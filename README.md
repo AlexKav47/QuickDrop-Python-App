@@ -30,13 +30,11 @@ The project is designed for quick local transfers between devices without needin
 
 ## Tech Stack
 
-- Python
-- Flask
-- HTML
-- CSS
-- JavaScript
-- QRCode Python package
-- Werkzeug secure filename handling
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,flask,html,css,javascript" />
+  </a>
+</p>
 
 ---
 
