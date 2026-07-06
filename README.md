@@ -6,11 +6,14 @@ The project is designed for quick local transfers between devices without needin
 
 ---
 
+
 ## Preview
 
 ![QuickDrop Preview](assets/quickdrop-preview.png)
 
+
 ---
+
 
 ## Features
 
@@ -26,7 +29,9 @@ The project is designed for quick local transfers between devices without needin
 - Clean responsive interface
 - Works on desktop and mobile browsers
 
+
 ---
+
 
 ## Tech Stack
 
@@ -36,7 +41,9 @@ The project is designed for quick local transfers between devices without needin
   </a>
 </p>
 
+
 ---
+
 
 ## Project Structure
 
